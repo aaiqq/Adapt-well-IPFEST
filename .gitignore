@@ -1,6 +1,8 @@
-# Abaikan dataset besar & cache
-data/
+# Abaikan dataset mentah & file besar
 *.csv
 *.parquet
+Data/*/raw/
+Data/*/cleaned/
+Data/*/processed/
 __pycache__/
 .ipynb_checkpoints/
