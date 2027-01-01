@@ -1,0 +1,6 @@
+# Abaikan dataset besar & cache
+data/
+*.csv
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
